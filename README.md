@@ -1,1 +1,12 @@
-These files contains DEMO VERSİON of Project Flowfocus, a pomodoro website. Please remember that while interacting with and examining the project. And feel free to contect with me from Gmail, Instagram or X (old Twitter) for all kinds of ideas and criticisms.
+# Project FocusFlow (Demo)
+
+A Pomodoro timer and task management web application demo built with HTML, CSS, and JavaScript.
+
+## Features
+* Pomodoro timer with audio notification (`audio.wav`)
+* Task management (`gorevler`)
+* Focus mode (`focus`)
+* Motivational quotes (`quotes.txt`)
+
+## Note
+This repository contains a **demo version** of FocusFlow. Feel free to reach out via email, Instagram, or X for any feedback or suggestions.
