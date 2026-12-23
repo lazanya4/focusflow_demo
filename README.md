@@ -9,4 +9,4 @@ A Pomodoro timer and task management web application demo built with HTML, CSS, 
 * Motivational quotes (`quotes.txt`)
 
 ## Note
-This repository contains a **demo version** of FocusFlow. Feel free to reach out via email, Instagram, or X for any feedback or suggestions.
+This repository contains a **demo version** of Project FocusFlow. Feel free to reach out via email, Instagram, or X for any feedback or suggestions.
